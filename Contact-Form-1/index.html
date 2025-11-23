@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Responsive Contact Form</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;1,100;1,300;1,400&family=Oswald:wght@200..700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+
+    <div class="container">
+        <h1 class="heading">CONTACT</h1>
+        <div class="contact-row">
+            <div class="contact-col">
+                <form action="#">
+                    <div class="input-wrapper">
+                        <input type="text" class="field" name="name" placeholder="NAME" required>
+                    </div>
+                    <div class="input-wrapper">
+                        <input type="email" class="field" name="email" placeholder="EMAIL" required>
+                    </div>
+                    <div class="input-wrapper">
+                        <textarea class="msg" name="message" rows="12" placeholder="MESSAGE" required></textarea>
+                    </div>
+                    <button type="submit" class="btn">
+                        <i class="fa-solid fa-paper-plane"></i>
+                        <span class="send-btn">SEND</span>
+                    </button>
+                </form>
+            </div>
+            <div class="contact-col">
+            <ul>
+            <li>
+                <i class="fa-solid fa-location-dot"></i>
+                <a class="contact-link" href="#">Seattle | WA</a>
+            </li>
+            <li>
+                <i class="fa-solid fa-phone"></i>
+                <a class="contact-link" href="#">(212) 555-2368</a>
+            </li>
+            <li>
+                <i class="fa-solid fa-envelope"></i>
+                <a class="contact-link" href="#">emailme@gmail.com</a>
+            </li>
+            </ul>
+
+            <div class="social-icons">
+                <i class="fa-brands fa-github"></i>
+                <i class="fa-brands fa-twitter"></i>
+                <i class="fa-brands fa-instagram"></i>
+                <i class="fa-brands fa-codepen"></i> 
+            </div>
+            <div class="copyright">&copy; ALL OF THE RIGHTS RESERVED</div>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>

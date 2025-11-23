@@ -1,0 +1,110 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Montserrat", sans-serif;
+}
+body{
+    background: linear-gradient(rgba(123, 103, 198, 0.9), rgba(132, 106, 221, 0.9)), url(bg-img.jpg);
+    background-size: 100% 100%;
+    justify-content: center;
+    height: 100vh;
+    padding: 0 22px;
+}
+body,.row{
+    display: flex;
+    align-items: center;
+}
+.container{
+    width: 1120px;
+    padding: 6rem 0 9rem 0;
+    border-radius: 10px;
+}
+.container,.field:focus,.msg:focus{
+    background-color: #fff;
+}
+.row{
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+}
+.col-left,.col-right{
+    width: 90%;
+    max-width: 380px;
+}
+.envelope-img{
+    max-width: 100%;
+    height: auto;
+    margin-top: 40px;
+    transition: 0.5s ease;
+}
+.envelope-img:hover{
+    transform: rotateY(12deg) rotateX(12deg) scale(1.09);
+}
+.title{
+    font-weight: 800;
+    margin-bottom: 36px;
+}
+.input-wrapper{
+    position: relative;
+}
+.input-wrapper:focus-within .fa-solid{
+    transform: translateY(-50%) translateX(-8px);
+    color: #806dd6;
+}
+.fa-solid{
+    position: absolute;
+    top: 50%;
+    left: 25px;
+    transform: translateY(-50%);
+    font-size: 14px;
+}
+.field{
+    padding-left: 45px;
+}
+.msg{
+    padding: 16px 0 0 25px;
+}
+.field,.msg{
+    background-color: #e6e6e6;
+    margin: 6px 0;
+    border: none;
+    outline: none;
+}
+.field,.msg,.btn{
+    font-weight: 700;
+    width: 100%;
+    border-radius: 22px;
+}
+.field,.btn{
+    height: 47px;
+}
+.field,.msg,.btn,.fa-solid,.field::placeholder,.msg::placeholder{
+    transition: 0.4s ease;
+}
+.fa-solid,.field::placeholder,.msg::placeholder{
+    color: #a2a0a1;
+}
+.field:focus::placeholder,.msg:focus::placeholder{
+    color: transparent;
+}
+.field:focus,.msg:focus{
+    box-shadow: 0 0 10px 4px rgba(128, 109, 214, 0.4);
+}
+.btn{
+    background-color: #806dd6;
+    border: 2px solid #7968c6;
+    color: #fff;
+    margin-top: 18px;
+}
+.envelope-img,.btn{
+    cursor: pointer;
+}
+.btn:hover{
+    background-color: #000;
+    border-color: transparent;
+}
+@media (max-width: 768px){
+    .col-left{
+        display: none;
+    }
+}
